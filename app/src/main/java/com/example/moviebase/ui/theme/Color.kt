@@ -2,10 +2,15 @@ package com.example.moviebase.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val CinemaRed = Color(0xFFE50914)
+val CinemaRedDark = Color(0xFFB80710)
+val DarkBackground = Color(0xFF121212)
+val DarkSurface = Color(0xFF1E1E1E)
+val TextPrimaryDark = Color(0xFFFFFFFF)
+val TextSecondaryDark = Color(0xFFA0A0A0)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val LightPrimary = Color(0xFF8C0E12)
+val LightBackground = Color(0xFFF9F9F9)
+val LightSurface = Color(0xFFFFFFFF)
+val TextPrimaryLight = Color(0xFF1C1C1C)
+val TextSecondaryLight = Color(0xFF666666)
